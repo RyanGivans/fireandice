@@ -72,3 +72,5 @@ Bella’s keeps its own HTML, CSS, JavaScript, fonts, images and licensed racing
 Update menu items, prices, daily specials and packages in `bellas/app.js`. Page copy and contact details live in `bellas/index.html`. Styling is in `bellas/style.css`. Motion respects the visitor’s reduced-motion preference and also has a pause control. Food and portrait imagery is illustrative. Racing footage is licensed stock, rather than footage of a particular Low-owned horse.
 
 Run `node --check bellas/app.js`, `node --check assets/js/main.js`, `python scripts/validate.py`, and `node scripts/validate-menu.js` before publishing changes.
+
+Bella’s food-first design includes five illustrated food photographs, a ticket-logo entrance, a direct today’s-deal call button, all five packages in a responsive comparison, pickup details and a persistent ordering bar. New food images are clearly described as illustrative and can be replaced with actual restaurant photography using the same asset filenames. The heritage text does not identify the pictured horse as Bella or assert an unconfirmed naming history.
