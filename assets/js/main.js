@@ -5,6 +5,7 @@
   const navItems = [
     ['home', 'Home', 'index.html'],
     ['menu', 'Menus', 'menu.html'],
+    ['bellas', 'Bella’s Pizza', 'bellas/'],
     ['experiences', 'Experiences', 'experiences.html'],
     ['gallery', 'Gallery', 'gallery.html'],
     ['events', 'Private Dining', 'private-dining.html'],
@@ -52,7 +53,7 @@
             <div>
               <p class="footer-title">Explore</p>
               <div class="footer-links">
-                <a href="menu.html">Menus</a><a href="experiences.html">The Experience</a><a href="gallery.html">Gallery</a><a href="private-dining.html">Private Dining</a>
+                <a href="menu.html">Menus</a><a href="bellas/">Bella’s Pizzeria</a><a href="experiences.html">The Experience</a><a href="gallery.html">Gallery</a><a href="private-dining.html">Private Dining</a>
               </div>
             </div>
             <div>

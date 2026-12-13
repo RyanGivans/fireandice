@@ -157,3 +157,6 @@
   .reveal { opacity:1; transform:none; }
   #element-canvas { display:none; }
 }
+
+/* Keep the expanded restaurant navigation comfortable on smaller laptops. */
+@media (min-width:1081px) and (max-width:1350px){.header-inner{grid-template-columns:190px 1fr 185px;gap:16px}.desktop-nav{gap:16px}.desktop-nav a{letter-spacing:.08em;white-space:nowrap}}

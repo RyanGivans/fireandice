@@ -61,3 +61,14 @@ This package intentionally includes only the Pages deployment workflow. The olde
 - Add analytics and consent controls if desired.
 - Replace or supplement gallery assets as new professional photography becomes available.
 - Complete final accessibility and device review on the production domain.
+
+
+## Bella’s Pizzeria
+
+The Bella’s website lives in `bellas/` and deploys with the existing GitHub Pages workflow. Open `/bellas/` beneath the deployed Fire & Ice website. The Fire & Ice desktop navigation, mobile menu and footer link to it. Bella’s has a return link to Fire & Ice in its footer.
+
+Bella’s keeps its own HTML, CSS, JavaScript, fonts, images and licensed racing video. It includes daily specials before the menu, five configurable Race Day Packages, a local order list called **Your Starting Lineup**, and larger-order catering contact links. The order list is saved in the visitor’s browser and customers call to place their orders.
+
+Update menu items, prices, daily specials and packages in `bellas/app.js`. Page copy and contact details live in `bellas/index.html`. Styling is in `bellas/style.css`. Motion respects the visitor’s reduced-motion preference and also has a pause control. Food and portrait imagery is illustrative. Racing footage is licensed stock, rather than footage of a particular Low-owned horse.
+
+Run `node --check bellas/app.js`, `node --check assets/js/main.js`, `python scripts/validate.py`, and `node scripts/validate-menu.js` before publishing changes.
