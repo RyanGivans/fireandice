@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Package Bella’s core assets
+        run: node scripts/package-bellas.cjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site
